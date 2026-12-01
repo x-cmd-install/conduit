@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10315,
       "digest": "sha256:5ed244e5043f6e1b2df18f2b5feef73bc7b85e4a16a1e3fdb6443d01161fd7b0",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-25T22:22:15Z",
       "updated_at": "2026-11-25T22:22:15Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.0/checksums.txt.sigstore.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 340169,
       "digest": "sha256:3faf58a428e8ed0e750e1dc5c78031829ab1fa4b2365029c16b433e0b34a899b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T22:22:13Z",
       "updated_at": "2026-11-25T22:22:14Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.0/conduit_0.22.0_Linux_arm64.tar.gz.sbom.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 28012787,
       "digest": "sha256:cd7978188af5ce76af798e549e2bab89ea868235cda11c0973b614a42cc4b5e8",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-25T22:22:09Z",
       "updated_at": "2026-11-25T22:22:11Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.0/conduit_0.22.0_Linux_x86_64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 344256,
       "digest": "sha256:0477c65cf66ae59dafef549652cfbb1033b635966ccd329bd1c3f477498c5b64",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T22:22:14Z",
       "updated_at": "2026-11-25T22:22:15Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.0/conduit_0.22.0_Windows_arm64.zip.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 344473,
       "digest": "sha256:5fbbf59a2589362caa5cb33cce4d223f107552fc2541b8ae37604f1383cc9c03",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-25T22:22:14Z",
       "updated_at": "2026-11-25T22:22:15Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.0/conduit_0.22.0_Windows_x86_64.zip.sbom.json"
