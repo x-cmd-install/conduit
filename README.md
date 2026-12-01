@@ -14,15 +14,15 @@ x install conduit
 
 ## Code insight
 
-Total: **416,719** lines of code across **1880** files in the top 5 languages.
+Total: **418,376** lines of code across **1892** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 216,970 | 75,890 | 34,049 | 1492 |
+| Go | 218,072 | 76,279 | 34,198 | 1498 |
 | Json | 184,478 | 0 | 13 | 152 |
-| Yaml | 8,402 | 1,527 | 178 | 189 |
-| Sh | 2,177 | 1,182 | 332 | 37 |
-| Python | 1,884 | 189 | 260 | 10 |
+| Yaml | 8,713 | 1,685 | 192 | 195 |
+| Sh | 2,276 | 1,207 | 336 | 37 |
+| Python | 2,029 | 219 | 269 | 10 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **416,719** lines of code across **1880** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.23.0-nightly.20261128` (2026-11-27)
-- **Last commit**: 2026-11-30
+- **Latest**: `v0.23.0-nightly.20261201` (2026-11-27)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 617 · **Forks**: 69 · **Open issues**: 802 · **Contributors**: 29
+- **Stars**: 617 · **Forks**: 69 · **Open issues**: 805 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 2220 · **Open PRs**: 33 · **Closed issues**: 648 · **Open issues**: 154 · **Commits**: 2193
+- **Releases**: 54 · **Merged PRs**: 2230 · **Open PRs**: 36 · **Closed issues**: 649 · **Open issues**: 156 · **Commits**: 2203
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 8 | 99 | 6 | 10 | 11 | 74 |
-| last60d | 2026-10-01 | 17 | 370 | 23 | 86 | 53 | 367 |
-| 90d | 2026-09-01 | 17 | 391 | 24 | 88 | 56 | 395 |
-| last180d | 2026-06-03 | 24 | 656 | 28 | 119 | 85 | 674 |
-| 360d | 2025-12-05 | 24 | 693 | 29 | 119 | 85 | 710 |
-| last720d | 2024-12-10 | 32 | 979 | 33 | 195 | 95 | 997 |
+| 30d | 2026-11-01 | 8 | 109 | 10 | 11 | 13 | 84 |
+| last60d | 2026-10-02 | 17 | 380 | 26 | 87 | 55 | 377 |
+| 90d | 2026-09-02 | 17 | 400 | 27 | 89 | 58 | 405 |
+| last180d | 2026-06-04 | 24 | 666 | 31 | 120 | 87 | 684 |
+| 360d | 2025-12-06 | 24 | 703 | 32 | 120 | 87 | 720 |
+| last720d | 2024-12-11 | 32 | 989 | 36 | 196 | 97 | 1007 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for conduit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:42Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:29:59Z._
