@@ -1,0 +1,201 @@
+about:
+  description: "Conduit streams data between data stores. Kafka Connect replacement. No JVM required."
+  license: Apache-2.0
+  homepage: https://conduit.io
+  head: db7b426
+  archived: false
+  latestVersion: "v0.23.0-nightly.20261202"
+  latestRelease: "v0.20.7"
+  latestPrerelease: "v0.23.0-nightly.20261202"
+  collectedAt: 2026-12-02T22:09:31Z
+timeline:
+  created: 2022-01-11
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-12-02
+popularity:
+  star: 617
+  watcher: 9
+  fork: 69
+  release: 54
+  contributor: 29
+  pullRequest: 2596
+  issue: 806
+language:
+  Go: 11151587
+  Shell: 179194
+  Python: 115074
+  Go Template: 47787
+  Java: 26155
+  JavaScript: 17637
+  Makefile: 16633
+  HCL: 11048
+  Dockerfile: 5690
+  PLpgSQL: 4626
+  HTML: 3449
+  CSS: 202
+totalBytes: 11579082
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 8
+    mergedPR: 112
+    openPR: 10
+    closedIssue: 9
+    openIssue: 13
+    commit: 95
+  last60d:
+    since: 2026-10-03
+    release: 17
+    mergedPR: 391
+    openPR: 26
+    closedIssue: 87
+    openIssue: 56
+    commit: 388
+  last90d:
+    since: 2026-09-03
+    release: 17
+    mergedPR: 409
+    openPR: 27
+    closedIssue: 89
+    openIssue: 59
+    commit: 416
+  last180d:
+    since: 2026-06-05
+    release: 24
+    mergedPR: 677
+    openPR: 31
+    closedIssue: 120
+    openIssue: 88
+    commit: 695
+  last360d:
+    since: 2025-12-07
+    release: 24
+    mergedPR: 714
+    openPR: 32
+    closedIssue: 120
+    openIssue: 88
+    commit: 731
+  last720d:
+    since: 2024-12-12
+    release: 32
+    mergedPR: 998
+    openPR: 36
+    closedIssue: 196
+    openIssue: 98
+    commit: 1018
+total:
+  release: 54
+  mergedPR: 2241
+  openPR: 36
+  closedIssue: 649
+  openIssue: 157
+  commit: 2214
+---
+path: /home/runner/.x-repo/github.com/ConduitIO/conduit
+collectedAt: 2026-12-02T22:09:43Z
+loc:
+  Go:
+    code: 218071
+    comments: 76286
+    blanks: 34199
+    files: 1498
+  Json:
+    code: 184478
+    comments: 0
+    blanks: 13
+    files: 152
+  Yaml:
+    code: 8719
+    comments: 1703
+    blanks: 192
+    files: 195
+  Sh:
+    code: 2287
+    comments: 1223
+    blanks: 336
+    files: 37
+  Python:
+    code: 2106
+    comments: 228
+    blanks: 278
+    files: 10
+  Protobuf:
+    code: 990
+    comments: 225
+    blanks: 112
+    files: 1
+  Java:
+    code: 544
+    comments: 72
+    blanks: 37
+    files: 2
+  JavaScript:
+    code: 403
+    comments: 86
+    blanks: 33
+    files: 9
+  Makefile:
+    code: 267
+    comments: 122
+    blanks: 58
+    files: 5
+  Sql:
+    code: 263
+    comments: 103
+    blanks: 46
+    files: 6
+  Hcl:
+    code: 241
+    comments: 44
+    blanks: 41
+    files: 4
+  Dockerfile:
+    code: 52
+    comments: 50
+    blanks: 9
+    files: 3
+  Html:
+    code: 40
+    comments: 1
+    blanks: 1
+    files: 3
+  Toml:
+    code: 20
+    comments: 5
+    blanks: 3
+    files: 1
+  Css:
+    code: 16
+    comments: 1
+    blanks: 3
+    files: 3
+  Svg:
+    code: 12
+    comments: 1
+    blanks: 1
+    files: 3
+  Bash:
+    code: 3
+    comments: 8
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 50180
+    blanks: 10331
+    files: 257
+  Text:
+    code: 0
+    comments: 331193
+    blanks: 95958
+    files: 5047
+total:
+  code: 420156
+  comments: 461738
+  blanks: 141755
+  files: 7237
+---
+
+---
