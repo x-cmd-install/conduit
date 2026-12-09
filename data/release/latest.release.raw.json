@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 26891628,
       "digest": "sha256:c89a9346136cab2e564fcca4b2fd5516dd63c4b47d4a713e2742420afc91e95f",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-07T16:55:04Z",
       "updated_at": "2026-12-07T16:55:05Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 28641063,
       "digest": "sha256:594512b5db7d2c1ec085bcd861d84a3491eb355b520520f6d33aefaa6d9e3366",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-07T16:55:06Z",
       "updated_at": "2026-12-07T16:55:08Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 25676244,
       "digest": "sha256:2676938e71209df99fbc94bec4dd88e67d45018c375fdf808cd148021c905ec9",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-07T16:55:09Z",
       "updated_at": "2026-12-07T16:55:10Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_arm64.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 28069851,
       "digest": "sha256:511ebbc53bd72e75d767975ec88dbcef96acf9f51e3afc62ad23f2177922d8bd",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-07T16:55:04Z",
       "updated_at": "2026-12-07T16:55:05Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_x86_64.tar.gz"
