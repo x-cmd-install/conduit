@@ -32,7 +32,7 @@ Total: **530,014** lines of code across **2615** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.23.0-nightly.20261210` (2026-12-07)
+- **Latest**: `v0.23.0-nightly.20261212` (2026-12-07)
 - **Last commit**: 2026-12-11
 - **Assets in release**: 22
 
@@ -42,18 +42,18 @@ Total: **530,014** lines of code across **2615** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 2470 · **Open PRs**: 18 · **Closed issues**: 691 · **Open issues**: 192 · **Commits**: 2422
+- **Releases**: 57 · **Merged PRs**: 2470 · **Open PRs**: 19 · **Closed issues**: 691 · **Open issues**: 192 · **Commits**: 2422
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 10 | 305 | 18 | 36 | 57 | 287 |
-| last60d | 2026-10-12 | 19 | 560 | 18 | 88 | 78 | 554 |
-| 90d | 2026-09-12 | 19 | 624 | 18 | 129 | 92 | 619 |
-| last180d | 2026-06-14 | 26 | 905 | 18 | 162 | 123 | 903 |
-| 360d | 2025-12-16 | 26 | 940 | 18 | 162 | 123 | 936 |
-| last720d | 2024-12-21 | 34 | 1214 | 18 | 222 | 133 | 1208 |
+| 30d | 2026-11-12 | 11 | 305 | 19 | 35 | 57 | 287 |
+| last60d | 2026-10-13 | 19 | 539 | 19 | 68 | 69 | 554 |
+| 90d | 2026-09-13 | 20 | 624 | 19 | 129 | 92 | 619 |
+| last180d | 2026-06-15 | 27 | 904 | 19 | 162 | 123 | 903 |
+| 360d | 2025-12-17 | 27 | 940 | 19 | 162 | 123 | 936 |
+| last720d | 2024-12-22 | 35 | 1214 | 19 | 222 | 133 | 1208 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for conduit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:13:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:11:02Z._
