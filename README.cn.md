@@ -32,7 +32,7 @@ x install conduit
 
 ## 发布
 
-- **最新版本**: `v0.23.0-nightly.20261215` (2026-12-07)
+- **最新版本**: `v0.24.0-nightly.20261216` (2026-12-16)
 - **最近提交**: 2026-12-15
 - **Release 含资产**: 22 个
 
@@ -42,45 +42,45 @@ x install conduit
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 2485 · **开放 PR**: 18 · **已关闭 issue**: 691 · **开放 issue**: 198 · **提交数**: 2431
+- **发布数**: 59 · **已合并 PR**: 2487 · **开放 PR**: 19 · **已关闭 issue**: 691 · **开放 issue**: 198 · **提交数**: 2431
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 11 | 317 | 18 | 35 | 63 | 287 |
-| last60d | 2026-10-16 | 17 | 463 | 18 | 44 | 71 | 441 |
-| 90d | 2026-09-16 | 20 | 636 | 18 | 129 | 98 | 623 |
-| last180d | 2026-06-18 | 27 | 919 | 18 | 162 | 129 | 911 |
-| 360d | 2025-12-20 | 27 | 955 | 18 | 162 | 129 | 943 |
-| last720d | 2024-12-25 | 35 | 1225 | 18 | 222 | 139 | 1215 |
+| 30d | 2026-11-16 | 13 | 318 | 19 | 35 | 63 | 287 |
+| last60d | 2026-10-17 | 17 | 445 | 19 | 44 | 71 | 441 |
+| 90d | 2026-09-17 | 22 | 637 | 19 | 129 | 98 | 623 |
+| last180d | 2026-06-19 | 29 | 921 | 19 | 162 | 129 | 911 |
+| 360d | 2025-12-21 | 29 | 957 | 19 | 162 | 129 | 943 |
+| last720d | 2024-12-26 | 37 | 1227 | 19 | 222 | 139 | 1214 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/checksums.txt) | 2.0 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/checksums.txt.sigstore.json) | 9.8 KiB | `other` |
-| [conduit_0.22.3_Darwin_arm64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_arm64.tar.gz) | 25.6 MiB | `native/darwin/arm64` |
-| [conduit_0.22.3_Darwin_arm64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_arm64.tar.gz.sbom.json) | 332.5 KiB | `native/darwin/arm64` |
-| [conduit_0.22.3_Darwin_x86_64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_x86_64.tar.gz) | 27.3 MiB | `native/darwin/x64` |
-| [conduit_0.22.3_Darwin_x86_64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Darwin_x86_64.tar.gz.sbom.json) | 332.8 KiB | `native/darwin/x64` |
-| [conduit_0.22.3_Linux_arm64.deb](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_arm64.deb) | 24.5 MiB | `native/linux/arm64` |
-| [conduit_0.22.3_Linux_arm64.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_arm64.rpm) | 24.5 MiB | `native/linux/arm64` |
-| [conduit_0.22.3_Linux_arm64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_arm64.tar.gz) | 24.5 MiB | `native/linux/arm64` |
-| [conduit_0.22.3_Linux_arm64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_arm64.tar.gz.sbom.json) | 332.2 KiB | `native/linux/arm64` |
-| [conduit_0.22.3_Linux_i386.deb](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_i386.deb) | 24.9 MiB | `native/linux/x86` |
-| [conduit_0.22.3_Linux_i386.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_i386.rpm) | 24.9 MiB | `native/linux/x86` |
-| [conduit_0.22.3_Linux_i386.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_i386.tar.gz) | 24.9 MiB | `native/linux/x86` |
-| [conduit_0.22.3_Linux_i386.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_i386.tar.gz.sbom.json) | 332.0 KiB | `native/linux/x86` |
-| [conduit_0.22.3_Linux_x86_64.deb](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_x86_64.deb) | 26.8 MiB | `native/linux/x64` |
-| [conduit_0.22.3_Linux_x86_64.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_x86_64.rpm) | 26.8 MiB | `native/linux/x64` |
-| [conduit_0.22.3_Linux_x86_64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_x86_64.tar.gz) | 26.8 MiB | `native/linux/x64` |
-| [conduit_0.22.3_Linux_x86_64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Linux_x86_64.tar.gz.sbom.json) | 332.4 KiB | `native/linux/x64` |
-| [conduit_0.22.3_Windows_arm64.zip](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Windows_arm64.zip) | 24.6 MiB | `native/win/arm64` |
-| [conduit_0.22.3_Windows_arm64.zip.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Windows_arm64.zip.sbom.json) | 336.2 KiB | `native/win/arm64` |
-| [conduit_0.22.3_Windows_x86_64.zip](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Windows_x86_64.zip) | 27.3 MiB | `native/win/x64` |
-| [conduit_0.22.3_Windows_x86_64.zip.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.22.3/conduit_0.22.3_Windows_x86_64.zip.sbom.json) | 336.4 KiB | `native/win/x64` |
+| [checksums.txt](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/checksums.txt) | 2.0 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/checksums.txt.sigstore.json) | 9.6 KiB | `other` |
+| [conduit_0.23.0_Darwin_arm64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_arm64.tar.gz) | 27.2 MiB | `native/darwin/arm64` |
+| [conduit_0.23.0_Darwin_arm64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_arm64.tar.gz.sbom.json) | 335.8 KiB | `native/darwin/arm64` |
+| [conduit_0.23.0_Darwin_x86_64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_x86_64.tar.gz) | 29.0 MiB | `native/darwin/x64` |
+| [conduit_0.23.0_Darwin_x86_64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_x86_64.tar.gz.sbom.json) | 336.0 KiB | `native/darwin/x64` |
+| [conduit_0.23.0_Linux_arm64.deb](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.deb) | 26.0 MiB | `native/linux/arm64` |
+| [conduit_0.23.0_Linux_arm64.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.rpm) | 26.0 MiB | `native/linux/arm64` |
+| [conduit_0.23.0_Linux_arm64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.tar.gz) | 26.0 MiB | `native/linux/arm64` |
+| [conduit_0.23.0_Linux_arm64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.tar.gz.sbom.json) | 335.5 KiB | `native/linux/arm64` |
+| [conduit_0.23.0_Linux_i386.deb](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_i386.deb) | 26.5 MiB | `native/linux/x86` |
+| [conduit_0.23.0_Linux_i386.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_i386.rpm) | 26.5 MiB | `native/linux/x86` |
+| [conduit_0.23.0_Linux_i386.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_i386.tar.gz) | 26.5 MiB | `native/linux/x86` |
+| [conduit_0.23.0_Linux_i386.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_i386.tar.gz.sbom.json) | 335.3 KiB | `native/linux/x86` |
+| [conduit_0.23.0_Linux_x86_64.deb](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.deb) | 28.4 MiB | `native/linux/x64` |
+| [conduit_0.23.0_Linux_x86_64.rpm](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.rpm) | 28.4 MiB | `native/linux/x64` |
+| [conduit_0.23.0_Linux_x86_64.tar.gz](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.tar.gz) | 28.4 MiB | `native/linux/x64` |
+| [conduit_0.23.0_Linux_x86_64.tar.gz.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.tar.gz.sbom.json) | 335.7 KiB | `native/linux/x64` |
+| [conduit_0.23.0_Windows_arm64.zip](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_arm64.zip) | 26.1 MiB | `native/win/arm64` |
+| [conduit_0.23.0_Windows_arm64.zip.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_arm64.zip.sbom.json) | 339.5 KiB | `native/win/arm64` |
+| [conduit_0.23.0_Windows_x86_64.zip](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_x86_64.zip) | 29.0 MiB | `native/win/x64` |
+| [conduit_0.23.0_Windows_x86_64.zip.sbom.json](https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_x86_64.zip.sbom.json) | 339.7 KiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ conduit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:05:00Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:38:17Z._
