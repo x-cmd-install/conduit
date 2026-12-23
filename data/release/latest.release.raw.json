@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 30390418,
       "digest": "sha256:e6d9ddd82c82356e2662485092915e609ff5beea6a875ad97ed41a504ab87141",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:02Z",
       "updated_at": "2026-12-16T03:59:05Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 27231894,
       "digest": "sha256:bf8ce16619dc943764b97f75d030f3d0fdd44ed6ae62a96951c728c35439f62d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:10Z",
       "updated_at": "2026-12-16T03:59:12Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 27252662,
       "digest": "sha256:541d66df5905d716444e9ec7e1170cb14f62fa38c01cb5db88a66c8950a70295",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-16T03:59:05Z",
       "updated_at": "2026-12-16T03:59:08Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 29767405,
       "digest": "sha256:5c5741d41486ff4fc8adfef3a4bd8b91ba5190b556da1bb93b75fe05bc5852c6",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:08Z",
       "updated_at": "2026-12-16T03:59:11Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 29780314,
       "digest": "sha256:27d3130557b202953d097bc9eeacffcd759377e215f3ad686f4d3706049815fb",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-16T03:59:02Z",
       "updated_at": "2026-12-16T03:59:05Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.tar.gz"
