@@ -32,28 +32,28 @@ Total: **534,029** lines of code across **2653** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.24.0-nightly.20261223` (2026-12-16)
+- **Latest**: `v0.24.0-nightly.20261224` (2026-12-16)
 - **Last commit**: 2026-12-23
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 617 · **Forks**: 70 · **Open issues**: 902 · **Contributors**: 30
+- **Stars**: 617 · **Forks**: 71 · **Open issues**: 902 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 2498 · **Open PRs**: 12 · **Closed issues**: 694 · **Open issues**: 208 · **Commits**: 2442
+- **Releases**: 59 · **Merged PRs**: 2498 · **Open PRs**: 18 · **Closed issues**: 694 · **Open issues**: 208 · **Commits**: 2442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 13 | 321 | 12 | 37 | 73 | 284 |
-| last60d | 2026-10-24 | 16 | 391 | 12 | 44 | 77 | 346 |
-| 90d | 2026-09-24 | 22 | 645 | 12 | 132 | 108 | 632 |
-| last180d | 2026-06-26 | 29 | 931 | 12 | 165 | 139 | 922 |
-| 360d | 2025-12-28 | 29 | 966 | 12 | 165 | 139 | 953 |
-| last720d | 2025-01-02 | 37 | 1236 | 12 | 225 | 149 | 1222 |
+| 30d | 2026-11-24 | 13 | 321 | 18 | 37 | 73 | 284 |
+| last60d | 2026-10-25 | 16 | 390 | 18 | 44 | 77 | 346 |
+| 90d | 2026-09-25 | 22 | 645 | 18 | 132 | 108 | 632 |
+| last180d | 2026-06-27 | 29 | 931 | 18 | 165 | 139 | 922 |
+| 360d | 2025-12-29 | 29 | 965 | 18 | 165 | 139 | 953 |
+| last720d | 2025-01-03 | 37 | 1235 | 18 | 225 | 149 | 1222 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for conduit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:50:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:34:13Z._
