@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2056,
       "digest": "sha256:cad5f0e8526f5b7f8f222e5d2bfa18eb8db212f9bdb8892f2ede0c33ebb12508",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-16T03:59:13Z",
       "updated_at": "2026-12-16T03:59:13Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9843,
       "digest": "sha256:9ebf8347de5cf92de7a367ea468b27f8bc2f4f012de009ba48ae2b9685afead5",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-16T03:59:13Z",
       "updated_at": "2026-12-16T03:59:14Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/checksums.txt.sigstore.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 343889,
       "digest": "sha256:3c5de5b6ef5873fb880810adb94ddb67e78ef2a571ce1fab4fd8b7ea2afb066f",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:12Z",
       "updated_at": "2026-12-16T03:59:13Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_arm64.tar.gz.sbom.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 344106,
       "digest": "sha256:67ee7240276e7a165d9f67a801c866232810cab5d1ffa7453e7fed20efb2e7f2",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:12Z",
       "updated_at": "2026-12-16T03:59:13Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Darwin_x86_64.tar.gz.sbom.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 27252662,
       "digest": "sha256:541d66df5905d716444e9ec7e1170cb14f62fa38c01cb5db88a66c8950a70295",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-16T03:59:05Z",
       "updated_at": "2026-12-16T03:59:08Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 343528,
       "digest": "sha256:5bd608ce32f1787778c158eaba4bc412a93d1bb1f4c63e451027ee25c9456096",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:13Z",
       "updated_at": "2026-12-16T03:59:13Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_arm64.tar.gz.sbom.json"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 343311,
       "digest": "sha256:0c53e787c6fa4c8f02a6e877bfbfb7fe32d365fb32c1f5f182b747db1681d4f6",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:13Z",
       "updated_at": "2026-12-16T03:59:13Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_i386.tar.gz.sbom.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 29780314,
       "digest": "sha256:27d3130557b202953d097bc9eeacffcd759377e215f3ad686f4d3706049815fb",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-16T03:59:02Z",
       "updated_at": "2026-12-16T03:59:05Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 343745,
       "digest": "sha256:ab30cf37f696f27cdeddaab35040bf9f3073ef0859429ef02dff93ff90df0a22",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:12Z",
       "updated_at": "2026-12-16T03:59:12Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Linux_x86_64.tar.gz.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 347629,
       "digest": "sha256:96a7bbd22c97b8f304cb4d3aef3ba022a1e3fb503d1490510121e9b41acd5ec6",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:11Z",
       "updated_at": "2026-12-16T03:59:11Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_arm64.zip.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 347848,
       "digest": "sha256:edf087e9678e15ed6f078dd079169f1ea8004ab20004c304ec36d6e4a1077441",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T03:59:12Z",
       "updated_at": "2026-12-16T03:59:12Z",
       "browser_download_url": "https://github.com/ConduitIO/conduit/releases/download/v0.23.0/conduit_0.23.0_Windows_x86_64.zip.sbom.json"
