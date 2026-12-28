@@ -48,12 +48,12 @@ Total: **534,029** lines of code across **2653** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 12 | 294 | 18 | 31 | 70 | 284 |
-| last60d | 2026-10-28 | 13 | 370 | 18 | 44 | 77 | 346 |
-| 90d | 2026-09-28 | 22 | 645 | 18 | 132 | 107 | 632 |
-| last180d | 2026-06-30 | 29 | 931 | 18 | 165 | 139 | 922 |
-| 360d | 2026-01-01 | 29 | 965 | 18 | 165 | 139 | 953 |
-| last720d | 2025-01-06 | 37 | 1233 | 18 | 224 | 149 | 1221 |
+| 30d | 2026-11-28 | 11 | 285 | 18 | 31 | 70 | 164 |
+| last60d | 2026-10-29 | 13 | 370 | 18 | 44 | 77 | 330 |
+| 90d | 2026-09-29 | 22 | 645 | 18 | 132 | 107 | 632 |
+| last180d | 2026-07-01 | 29 | 931 | 18 | 165 | 139 | 871 |
+| 360d | 2026-01-02 | 29 | 965 | 18 | 165 | 139 | 951 |
+| last720d | 2025-01-07 | 37 | 1231 | 18 | 224 | 149 | 1219 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for conduit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:16:04Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:21Z._
