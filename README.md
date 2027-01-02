@@ -32,7 +32,7 @@ Total: **534,029** lines of code across **2653** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.24.0-nightly.20270101` (2026-12-16)
+- **Latest**: `v0.24.0-nightly.20270102` (2026-12-16)
 - **Last commit**: 2026-12-23
 - **Assets in release**: 22
 
@@ -48,12 +48,12 @@ Total: **534,029** lines of code across **2653** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 11 | 244 | 18 | 30 | 66 | 164 |
-| last60d | 2026-11-02 | 13 | 362 | 18 | 42 | 76 | 330 |
-| 90d | 2026-10-03 | 22 | 645 | 18 | 132 | 107 | 632 |
-| last180d | 2026-07-05 | 27 | 909 | 18 | 161 | 136 | 871 |
-| 360d | 2026-01-06 | 29 | 963 | 18 | 165 | 139 | 951 |
-| last720d | 2025-01-11 | 37 | 1225 | 18 | 220 | 149 | 1213 |
+| 30d | 2026-12-03 | 11 | 197 | 18 | 15 | 54 | 164 |
+| last60d | 2026-11-03 | 13 | 357 | 18 | 40 | 74 | 330 |
+| 90d | 2026-10-04 | 22 | 645 | 18 | 132 | 107 | 632 |
+| last180d | 2026-07-06 | 27 | 880 | 18 | 158 | 132 | 871 |
+| 360d | 2026-01-07 | 29 | 963 | 18 | 165 | 139 | 951 |
+| last720d | 2025-01-12 | 37 | 1225 | 18 | 220 | 149 | 1213 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for conduit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:26:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:58:04Z._
